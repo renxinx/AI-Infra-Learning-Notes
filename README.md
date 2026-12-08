@@ -3,4 +3,4 @@ Learning notes, technical explorations, and personal reflections on AI infrastru
 
 ## Table of Contents
 
-01. [Learning Inference Engineering Through SGLang Omni](learning-inference-engineering.md)
+01. [Learning Inference Engineering Through SGLang Omni](Learning%20Inference%20Engineering%20Through%20SGLang%20Omni.md)
