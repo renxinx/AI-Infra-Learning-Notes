@@ -1,4 +1,4 @@
-# Learning Inference Engineering Through SGLang Omni
+# Dabbling in SGLang Omni Through the Lens of Inference Optimization
 
 I've been spending some time learning about ML systems and inference engineering recently. As a regular SWE, I find this area interesting because a lot of the underlying engineering problems are familiar, but the context in which they occur is quite different. I know what caching, batching, and asynchronous execution are. But knowing these concepts doesn't necessarily mean I understand how to build an efficient inference engine. I also don't want to learn inference engineering by just memorizing a bunch of optimization techniques without understanding the problems that motivated them.
 
